@@ -3,271 +3,230 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rithesh - Portfolio</title>
-
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
- 
+  <title>RITHESH — Python Full Stack Developer</title>
+  <meta name="description" content="RITHESH — Python Full Stack Developer from Chennai. BCA AI & Data Science.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
- 
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
 
-<header>
-  <nav class="navbar navbar-expand-lg py-3">
-    <div class="container">
-      <a class="navbar-brand logo" href="#">Rithesh<span>.</span></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks" 
-              aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navLinks">
-        <ul class="navbar-nav ms-auto gap-2">
-          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#home" class="logo">RITHESH<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact" class="nav-cta magnetic">Hire Me</a>
+    </nav>
+  </div>
 </header>
 
+<main>
 
+<!-- HERO -->
 <section id="home" class="hero">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-lg-8 col-md-10">
-        <div class="hero-content">
-          <div class="hero-text">
-            <h3>Hello, I'm</h3>
-            <h1>Rithesh</h1>
-            <h2 class="typing-text">I'm a <span id="typing"></span></h2>
-            <p>Passionate about building interactive websites and solving real-world problems with code. Looking for opportunities to grow and contribute.</p>
-            <div class="hero-btns d-flex flex-wrap gap-3 justify-content-center mb-4">
-              <a href="#contact" class="btn-primary-custom">Hire Me</a>
-              <a href="Rithesh_Kumar_Resume.pdf" download class="btn-secondary-custom">Download CV</a>
-            </div>
-            <div class="social-icons d-flex gap-3 justify-content-center">
-              <a href="https://www.instagram.com/rithez_07?igsh=MXFleWNiZ24waTYzaQ==" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
-              <a href="https://github.com/Ritheshkumar5" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-              <a href="https://linkedin.com/in/rithesh" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            </div>
-          </div>
-        </div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow hero-anim" style="--d:.05s"><i></i> Chennai, India · Open to work</p>
+      <h1 class="hero-title">
+        <span class="line"><span class="hero-anim" style="--d:.15s">Hi, I'm</span></span>
+        <span class="line"><span class="hero-anim big" style="--d:.28s">RITHESH</span></span>
+        <span class="line"><span class="hero-anim" style="--d:.41s"><em>Python</em> Full Stack</span></span>
+        <span class="line"><span class="hero-anim" style="--d:.54s">Developer.</span></span>
+      </h1>
+      <p class="hero-sub hero-anim" style="--d:.7s">BCA in Artificial Intelligence &amp; Data Science. I build Django-powered web apps with clean interfaces and real data behind them.</p>
+      <div class="hero-btns hero-anim" style="--d:.85s">
+        <a href="#contact" class="btn btn-solid magnetic"><span>Hire Me</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="Rithesh_Kumar_Resume.pdf" download class="btn btn-ghost magnetic"><span>Download CV</span><i class="fa-solid fa-download"></i></a>
+      </div>
+      <div class="socials hero-anim" style="--d:1s">
+        <a href="https://www.instagram.com/rithez_07" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://github.com/Ritheshkumar5" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/rithesh" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-photo-wrap hero-anim" style="--d:.3s">
+      <div class="photo-ring" data-parallax="0.06">
+        <img src="about.jpg" alt="Portrait of Rithesh" class="hero-photo" width="480" height="480">
+      </div>
+      <div class="badge badge-a" data-parallax="-0.04"><strong data-count="5000" data-suffix="+">0</strong><span>Trips analysed</span></div>
+      <div class="badge badge-b" data-parallax="0.05"><strong data-count="2" data-suffix="">0</strong><span>Full stack projects</span></div>
+      <span class="spin-text" aria-hidden="true">PYTHON · DJANGO · MYSQL · </span>
+    </div>
+  </div>
+  <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- SKILLS MARQUEE -->
+<div class="marquee marquee-dark" aria-hidden="true">
+  <div class="marquee-track" data-marquee>
+    <span>Python</span><i>✦</i><span>Django</span><i>✦</i><span>MySQL</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Chart.js</span><i>✦</i><span>HTML5</span><i>✦</i><span>CSS3</span><i>✦</i><span>Git</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="section about">
+  <div class="wrap about-grid">
+    <div class="about-media reveal">
+      <div class="about-img-main" data-tilt>
+        <img src="about.jpg" alt="Rithesh" loading="lazy">
+      </div>
+      <img class="about-img-sub" data-parallax="0.08" loading="lazy" alt="Workspace with laptop and code" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=700&auto=format&fit=crop">
+    </div>
+    <div class="about-copy">
+      <p class="section-tag reveal">( 01 ) About</p>
+      <h2 class="section-title reveal">Fresher by title,<br><em>builder</em> by habit.</h2>
+      <p class="lead reveal">I'm a Python Full Stack Developer from Chennai, currently completing my BCA in Artificial Intelligence &amp; Data Science. I like turning data and messy ideas into simple, usable web apps.</p>
+      <p class="reveal">My work centres on Python and Django on the back end, MySQL for data, and HTML, CSS and JavaScript for the interface. I'm looking for a team where I can keep learning and ship real features.</p>
+      <div class="info-grid reveal">
+        <div><small>Name</small><span>Rithesh</span></div>
+        <div><small>Location</small><span>Chennai, India</span></div>
+        <div><small>Degree</small><span>BCA — AI &amp; Data Science</span></div>
+        <div><small>Status</small><span>Fresher · Open to work</span></div>
+        <div class="span-2"><small>Email</small><span>rithesh05rk@gmail.com</span></div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat reveal"><strong data-count="1000" data-suffix="+">0</strong><span>Trips in Metro Dashboard</span></div>
+    <div class="stat reveal"><strong data-count="2" data-suffix="">0</strong><span>Featured projects</span></div>
+    <div class="stat reveal"><strong data-count="4" data-suffix="">0</strong><span>Skill areas</span></div>
+    <div class="stat reveal"><strong data-count="100" data-suffix="%">0</strong><span>Commitment</span></div>
+  </div>
+</section>
 
-<section id="about" class="about">
-  <div class="container">
-    <h2 class="section-title">About <span>Me</span></h2>
-    <div class="row align-items-center g-5">
-      <div class="col-md-5">
-        <div class="about-img">
-          <img src="about.jpg" alt="About Me" class="img-fluid rounded-4 shadow">
-        </div>
-      </div>
-      <div class="col-md-7">
-        <div class="about-text">
-          <h3>Full Stack Developer | Fresher</h3>
-          <p>I'm a fresher in full stack Developer & software engineer. I specialize in HTML, CSS, JavaScript and React. I love turning complex problems into simple, beautiful designs.</p>
-          <div class="info-grid">
-            <div class="info-item"><strong>Name:</strong><span>Rithesh</span></div>
-            <div class="info-item"><strong>Email:</strong><span>rithesh05rk@gmail.com</span></div>
-            <div class="info-item"><strong>Location:</strong><span>Chennai, India</span></div>
-            <div class="info-item"><strong>Experience:</strong><span>Fresher</span></div>
-            <div class="info-item"><strong>Degree:</strong><span>BCA ( artificial intelligence & data science )</span></div>
-          </div>
-        </div>
-      </div>
+<!-- SKILLS -->
+<section id="skills" class="section skills">
+  <div class="wrap">
+    <p class="section-tag reveal">( 02 ) Skills</p>
+    <h2 class="section-title reveal">The <em>toolkit</em>.</h2>
+    <div class="skill-grid">
+      <article class="skill-card reveal">
+        <h3><span>01</span> Languages</h3>
+        <div class="tags"><b class="tag">Python</b><b class="tag">JavaScript</b><b class="tag">SQL</b><b class="tag">HTML5</b><b class="tag">CSS3</b></div>
+      </article>
+      <article class="skill-card reveal">
+        <h3><span>02</span> Frontend</h3>
+        <div class="tags"><b class="tag">HTML5</b><b class="tag">CSS3</b><b class="tag">JavaScript</b><b class="tag">React.js</b><b class="tag">Responsive Design</b><b class="tag">Chart.js</b></div>
+      </article>
+      <article class="skill-card reveal">
+        <h3><span>03</span> Backend</h3>
+        <div class="tags"><b class="tag">Python</b><b class="tag">Django</b><b class="tag">Django REST Framework</b><b class="tag">Django ORM</b></div>
+      </article>
+      <article class="skill-card reveal">
+        <h3><span>04</span> Database &amp; Tools</h3>
+        <div class="tags"><b class="tag">MySQL</b><b class="tag">SQLite</b><b class="tag">Git</b><b class="tag">GitHub</b><b class="tag">Problem Solving</b></div>
+      </article>
     </div>
   </div>
 </section>
 
+<!-- PROJECTS -->
+<section id="projects" class="section projects">
+  <div class="wrap">
+    <p class="section-tag reveal">( 03 ) Selected Work</p>
+    <h2 class="section-title reveal">Projects that <em>ship</em>.</h2>
 
-<section id="skills" class="skills">
-  <div class="container">
-    <h2 class="section-title">My <span>Skills</span></h2>
-    <div class="row g-5">
-      <div class="col-md-6">
-        <div class="skill-box">
-          <h3>Frontend</h3>
-          <div class="skill-item"><p>HTML5</p><div class="progress-bar-custom"><div class="progress" style="width:95%"></div></div></div>
-          <div class="skill-item"><p>CSS3 </p><div class="progress-bar-custom"><div class="progress" style="width:90%"></div></div></div>
-          <div class="skill-item"><p>JavaScript</p><div class="progress-bar-custom"><div class="progress" style="width:85%"></div></div></div>
-          <div class="skill-item"><p>React.js</p><div class="progress-bar-custom"><div class="progress" style="width:80%"></div></div></div>
+    <article class="project reveal" data-tilt>
+      <div class="project-img"><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?q=80&w=1200&auto=format&fit=crop" alt="Metro train in Chennai-style station" loading="lazy"><span class="project-num">01</span></div>
+      <div class="project-body">
+        <p class="project-kind"><i class="fa-solid fa-chart-column"></i> Data Dashboard</p>
+        <h3>Chennai Metro Dashboard</h3>
+        <p>An interactive analytics dashboard built on 5000+ metro trips, turning raw ride data into clear charts and trends through a Django back end and MySQL database.</p>
+        <div class="tags"><b class="tag">Python</b><b class="tag">Django</b><b class="tag">MySQL</b><b class="tag">Chart.js</b><b class="tag">5000+ Trips</b></div>
+        <div class="project-links">
+          <a href="https://github.com/Ritheshkumar5" target="_blank" rel="noopener" class="btn btn-solid magnetic"><span>View on GitHub</span><i class="fab fa-github"></i></a>
         </div>
       </div>
-      <div class="col-md-6">
-        <div class="skill-box">
-          <h3>Tools & Others</h3>
-          <div class="skill-item"><p>Git / GitHub</p><div class="progress-bar-custom"><div class="progress" style="width:85%"></div></div></div>
-          <div class="skill-item"><p>Responsive Design</p><div class="progress-bar-custom"><div class="progress" style="width:95%"></div></div></div>
-          <div class="skill-item"><p>Problem Solving</p><div class="progress-bar-custom"><div class="progress" style="width:90%"></div></div></div>
+    </article>
+
+    <article class="project project-flip reveal" data-tilt>
+      <div class="project-img"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?q=80&w=1200&auto=format&fit=crop" alt="Shelves of books in a library" loading="lazy"><span class="project-num">02</span></div>
+      <div class="project-body">
+        <p class="project-kind"><i class="fa-solid fa-book-open"></i> Web Application</p>
+        <h3>BookLoop — Book Store</h3>
+        <p>A web app where students can exchange, resell or donate old books, making study material more affordable and cutting waste. Includes registration, login, and add / search / view book flows.</p>
+        <div class="tags"><b class="tag">Python</b><b class="tag">Django</b><b class="tag">HTML5</b><b class="tag">CSS3</b><b class="tag">JavaScript</b><b class="tag">MySQL</b></div>
+        <div class="project-links">
+          <a href="https://github.com/Ritheshkumar5/BookLoop" target="_blank" rel="noopener" class="btn btn-solid magnetic"><span>View on GitHub</span><i class="fab fa-github"></i></a>
         </div>
       </div>
-      <div class="col-md-6">
-        <div class="skill-box">
-          <h3>Backend</h3>
-          <div class="skill-item"><p>Python</p><div class="progress-bar-custom"><div class="progress" style="width:85%"></div></div></div>
-          <div class="skill-item"><p>Django</p><div class="progress-bar-custom"><div class="progress" style="width:80%"></div></div></div>
-          <div class="skill-item"><p>Django REST Framework</p><div class="progress-bar-custom"><div class="progress" style="width:75%"></div></div></div>
-        </div>
-      </div>
-      <div class="col-md-6">
-        <div class="skill-box">
-          <h3>Data Bases</h3>
-          <div class="skill-item"><p>SQL</p><div class="progress-bar-custom"><div class="progress" style="width:85%"></div></div></div>
-          <div class="skill-item"><p>Django ORM</p><div class="progress-bar-custom"><div class="progress" style="width:80%"></div></div></div>
-          <div class="skill-item"><p>SQLite</p><div class="progress-bar-custom"><div class="progress" style="width:75%"></div></div></div>
-        </div>
-      </div>
+    </article>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section gallery">
+  <div class="wrap">
+    <p class="section-tag reveal">( 04 ) Gallery</p>
+    <h2 class="section-title reveal">Behind the <em>screen</em>.</h2>
+  </div>
+  <div class="marquee marquee-img" aria-label="Image gallery">
+    <div class="marquee-track slow" data-marquee>
+      <figure><img loading="lazy" alt="Code on a monitor" src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=600&auto=format&fit=crop"></figure>
+      <figure><img loading="lazy" alt="Laptop on a desk" src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=600&auto=format&fit=crop"></figure>
+      <figure><img loading="lazy" alt="Analytics dashboard" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=600&auto=format&fit=crop"></figure>
+      <figure><img loading="lazy" alt="Library interior" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=600&auto=format&fit=crop"></figure>
+      <figure><img loading="lazy" alt="Dark code editor" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=600&auto=format&fit=crop"></figure>
+      <figure><img loading="lazy" alt="Stack of books" src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=600&auto=format&fit=crop"></figure>
     </div>
   </div>
 </section>
 
-
-<section id="projects" class="projects">
-  <div class="container">
-    <h2 class="section-title">My <span>Projects</span></h2>
-    <div class="row justify-content-center">
-      
-      <!-- PROJECT 1 - SMART EXPENSES ANALYSER -->
-      <div class="col-lg-8 col-md-10">
-        <div class="project-card-single">
-          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=800&auto=format&fit=crop" alt="Smart Expenses Analyser" class="project-img">
-          <div class="project-content">
-            <div class="project-badge">
-              <i class="fas fa-chart-line"></i> Featured Project
-            </div>
-            <h3>Smart Expenses Analyser</h3>
-            <p>A comprehensive expense tracking and analysis tool that helps users manage their finances efficiently. Built with modern web technologies to provide real-time insights into spending patterns.</p>
-            <div class="project-tech">
-              <span class="tech-tag">HTML5</span>
-              <span class="tech-tag">CSS3</span>
-              <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">Chart.js</span>
-              <span class="tech-tag">Local Storage</span>
-            </div>
-            <div class="project-features">
-              <ul>
-                <li><i class="fas fa-check-circle"></i> Real-time expense tracking</li>
-                <li><i class="fas fa-check-circle"></i> Interactive data visualization</li>
-                <li><i class="fas fa-check-circle"></i> Category-wise spending analysis</li>
-                <li><i class="fas fa-check-circle"></i> Monthly budget management</li>
-                <li><i class="fas fa-check-circle"></i> Export reports in CSV</li>
-              </ul>
-            </div>
-            <div class="project-links-single">
-              <a href="https://github.com/Ritheshkumar5/Smart_expense_analyser.git" target="_blank" class="btn-primary-custom">
-                <i class="fas fa-external-link-alt"></i> Live Demo
-              </a>
-              <a href="https://github.com/Ritheshkumar5/Smart_expense_analyser.git" target="_blank" class="btn-secondary-custom">
-                <i class="fab fa-github"></i> Source Code
-              </a>
-            </div>
-          </div>
-        </div>
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <div class="wrap contact-grid">
+    <div class="contact-copy">
+      <p class="section-tag reveal">( 05 ) Contact</p>
+      <h2 class="section-title big-title reveal">Let's build<br>something <em>good</em>.</h2>
+      <p class="lead reveal">Open to full-time roles and freelance projects. Say hello — I reply fast.</p>
+      <ul class="contact-list reveal">
+        <li><i class="fa-regular fa-envelope"></i><span>rithesh05rk@gmail.com</span></li>
+        <li><i class="fa-solid fa-phone"></i><span>+91 99620 50587</span></li>
+        <li><i class="fa-solid fa-location-dot"></i><span>Chennai, Tamil Nadu</span></li>
+      </ul>
+      <div class="socials reveal">
+        <a href="https://www.instagram.com/rithez_07" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://github.com/Ritheshkumar5" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/rithesh" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
       </div>
-
-      <!-- PROJECT 2 - BOOK LOOP -->
-      <div class="col-lg-8 col-md-10 mt-5">
-        <div class="project-card-single">
-          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=800&auto=format&fit=crop" alt="Book Loop" class="project-img">
-          <div class="project-content">
-            <div class="project-badge">
-              <i class="fas fa-book-open"></i> Featured Project
-            </div>
-            <h3>Book Loop - Book Exchange Platform</h3>
-            <p>A web application where students can exchange, resell or donate their old books to others who need them. Many students struggle to buy expensive new books every semester, while old books remain unused at home. Book Loop connects book owners with book seekers, making books affordable, reducing waste and promoting reading.</p>
-            <div class="project-tech">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Django</span>
-              <span class="tech-tag">HTML5</span>
-              <span class="tech-tag">CSS3</span>
-              <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">MySQL</span>
-            </div>
-            <div class="project-features">
-              <ul>
-                <li><i class="fas fa-check-circle"></i> User Registration and Login</li>
-                <li><i class="fas fa-check-circle"></i> Add / Search / View Books</li>
-                <li><i class="fas fa-check-circle"></i> Exchange, Resell and Donate Books</li>
-                <li><i class="fas fa-check-circle"></i> Affordable Books for Students</li>
-                <li><i class="fas fa-check-circle"></i> Database Management with MySQL</li>
-              </ul>
-            </div>
-            <div class="project-links-single">
-              <a href="https://github.com/Ritheshkumar5/BookLoop" target="_blank" class="btn-primary-custom">
-                <i class="fas fa-external-link-alt"></i> Live Demo
-              </a>
-              <a href="https://github.com/Ritheshkumar5/BookLoop" target="_blank" class="btn-secondary-custom">
-                <i class="fab fa-github"></i> Source Code
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-
     </div>
+
+    <form class="contact-form reveal" id="contactForm" novalidate>
+      <div class="field"><input type="text" id="name" placeholder=" " autocomplete="name"><label for="name">Your name</label><span class="error-msg" id="nameError"></span></div>
+      <div class="field"><input type="email" id="email" placeholder=" " autocomplete="email"><label for="email">Your email</label><span class="error-msg" id="emailError"></span></div>
+      <div class="field"><input type="text" id="subject" placeholder=" "><label for="subject">Subject</label><span class="error-msg" id="subjectError"></span></div>
+      <div class="field"><textarea id="message" rows="5" placeholder=" "></textarea><label for="message">Your message</label><span class="error-msg" id="messageError"></span></div>
+      <button type="submit" class="btn btn-solid magnetic w-full"><span>Send on WhatsApp →</span><i class="fa-brands fa-whatsapp"></i></button>
+      <p id="formStatus" role="status"></p>
+    </form>
   </div>
 </section>
 
-<section id="contact" class="contact">
-  <div class="container">
-    <h2 class="section-title">Contact <span>Me</span></h2>
-    <div class="contact-container">
-      <div class="contact-info">
-        <h3>Get in Touch</h3>
-        <p>Open to full-time roles and freelance projects. Let's talk!</p>
-        <div class="contact-item"><strong>📧 Email:</strong><span>rithesh05rk@gmail.com</span></div>
-        <div class="contact-item"><strong>📞 Phone:</strong><span>+91 99620 50587</span></div>
-        <div class="contact-item"><strong>📍 Location:</strong><span>Chennai, Tamil Nadu</span></div>
-      </div>
-      <form class="contact-form" id="contactForm" novalidate>
-        <div class="form-group mb-3">
-          <input type="text" id="name" class="form-control" placeholder="Your Name">
-          <span class="error-msg" id="nameError"></span>
-        </div>
-        <div class="form-group mb-3">
-          <input type="email" id="email" class="form-control" placeholder="Your Email">
-          <span class="error-msg" id="emailError"></span>
-        </div>
-        <div class="form-group mb-3">
-          <input type="text" id="subject" class="form-control" placeholder="Subject">
-          <span class="error-msg" id="subjectError"></span>
-        </div>
-        <div class="form-group mb-3">
-          <textarea id="message" class="form-control" placeholder="Your Message" rows="5"></textarea>
-          <span class="error-msg" id="messageError"></span>
-        </div>
-        <button type="submit" class="btn-primary-custom w-100">Send Message</button>
-        <p id="formStatus"></p>
-      </form>
-    </div>
-  </div>
-</section>
+</main>
 
-<footer>
-  <div class="container">
-    <p class="mb-0">© 2026 Rithesh. All Rights Reserved.</p>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 RITHESH. All rights reserved.</p>
+    <p>Python Full Stack Developer · Chennai</p>
   </div>
-  <a href="#" class="back-to-top" id="backToTop">↑</a>
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
 </footer>
 
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-
 <script src="script.js"></script>
-
 </body>
 </html>
